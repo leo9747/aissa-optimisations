@@ -10,7 +10,8 @@ import argparse
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
-SA_FILE = '/home/leoh/.config/gcp/mcp-sheets-sa.json'
+import os
+SA_FILE = os.environ.get('GOOGLE_SA_KEY_PATH', os.path.expanduser('~/.config/gcp/mcp-sheets-sa.json'))
 SPREADSHEET_ID = '1fRcMKnx_1hehM6ZP4mr1319kSDZxN8fuEckYBSylZ8s'
 SCOPES = ['https://www.googleapis.com/auth/spreadsheets.readonly']
 
