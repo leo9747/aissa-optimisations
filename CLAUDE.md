@@ -1,5 +1,9 @@
 # AISSA Project
 
+## Repo
+- GitHub: `github.com/leo9747/aissa-optimisations`
+- Remote: `git@github.com:leo9747/aissa-optimisations.git` (SSH, username leo9747)
+
 AI Safety South Africa — in-person hub and network in Cape Town.
 
 ## Stack
